@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Экзаменационный тест — ЭНГМ-922</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header><div class="eyebrow">ПМ 01 · ЭНГМ-922</div><h1>Экзаменационный тест</h1><p>Вопросы и варианты ответов перемешиваются при каждом запуске.</p></header>
+    <section id="start" class="panel">
+      <h2>Выберите количество вопросов</h2>
+      <div class="mode-row">
+        <button class="mode selected" data-count="20"><strong>20</strong><span>вопросов</span></button>
+        <button class="mode" data-count="200"><strong>200</strong><span>вопросов</span></button>
+      </div>
+      <button id="startBtn" class="primary">Начать тест</button>
+      <p class="note">После выбора ответа изменить его нельзя. Правильный ответ подсвечивается зелёным, неправильный — красным.</p>
+    </section>
+    <section id="quiz" class="panel hidden">
+      <div class="topline"><span id="progressText">Вопрос 1 из 20</span><span id="scoreLive">Верно: 0</span></div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="question-number" id="questionNumber">ВОПРОС 1</div>
+      <h2 id="questionText"></h2>
+      <div id="answers" class="answers"></div>
+      <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+      <button id="nextBtn" class="primary" disabled>Следующий вопрос</button>
+    </section>
+    <section id="result" class="panel hidden">
+      <div class="result-icon">✓</div><div class="eyebrow">ТЕСТ ЗАВЕРШЁН</div><h2>Ваш результат</h2>
+      <div class="score"><span id="correctCount">0</span><small>из <span id="totalCount">20</span> правильных</small></div>
+      <div class="result-grid"><div><strong id="wrongCount">0</strong><span>Неправильно</span></div><div><strong id="percent">0%</strong><span>Результат</span></div></div>
+      <button id="restartBtn" class="primary">Пройти ещё раз</button>
+      <button id="homeBtn" class="secondary">К выбору количества</button>
+    </section>
+    <footer>В исходном документе найдено 199 вопросов (№ 139 отсутствует)</footer>
+  </main>
+  <script src="questions.js"></script><script src="app.js"></script>
+</body></html>
